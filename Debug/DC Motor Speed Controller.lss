@@ -1,0 +1,176 @@
+
+DC Motor Speed Controller.elf:     file format elf32-avr
+
+Sections:
+Idx Name          Size      VMA       LMA       File off  Algn
+  0 .text         000000e0  00000000  00000000  00000054  2**1
+                  CONTENTS, ALLOC, LOAD, READONLY, CODE
+  1 .data         00000000  00800060  00800060  00000134  2**0
+                  CONTENTS, ALLOC, LOAD, DATA
+  2 .comment      00000030  00000000  00000000  00000134  2**0
+                  CONTENTS, READONLY
+  3 .note.gnu.avr.deviceinfo 0000003c  00000000  00000000  00000164  2**2
+                  CONTENTS, READONLY
+  4 .debug_aranges 00000048  00000000  00000000  000001a0  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  5 .debug_info   0000065a  00000000  00000000  000001e8  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  6 .debug_abbrev 000005a7  00000000  00000000  00000842  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  7 .debug_line   000002a2  00000000  00000000  00000de9  2**0
+                  CONTENTS, READONLY, DEBUGGING
+  8 .debug_frame  00000058  00000000  00000000  0000108c  2**2
+                  CONTENTS, READONLY, DEBUGGING
+  9 .debug_str    000002fc  00000000  00000000  000010e4  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 10 .debug_loc    0000001e  00000000  00000000  000013e0  2**0
+                  CONTENTS, READONLY, DEBUGGING
+ 11 .debug_ranges 00000028  00000000  00000000  000013fe  2**0
+                  CONTENTS, READONLY, DEBUGGING
+
+Disassembly of section .text:
+
+00000000 <__vectors>:
+   0:	0c 94 2a 00 	jmp	0x54	; 0x54 <__ctors_end>
+   4:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+   8:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+   c:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  10:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  14:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  18:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  1c:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  20:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  24:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  28:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  2c:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  30:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  34:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  38:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  3c:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  40:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  44:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  48:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  4c:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+  50:	0c 94 34 00 	jmp	0x68	; 0x68 <__bad_interrupt>
+
+00000054 <__ctors_end>:
+  54:	11 24       	eor	r1, r1
+  56:	1f be       	out	0x3f, r1	; 63
+  58:	cf e5       	ldi	r28, 0x5F	; 95
+  5a:	d8 e0       	ldi	r29, 0x08	; 8
+  5c:	de bf       	out	0x3e, r29	; 62
+  5e:	cd bf       	out	0x3d, r28	; 61
+  60:	0e 94 36 00 	call	0x6c	; 0x6c <main>
+  64:	0c 94 6e 00 	jmp	0xdc	; 0xdc <_exit>
+
+00000068 <__bad_interrupt>:
+  68:	0c 94 00 00 	jmp	0	; 0x0 <__vectors>
+
+0000006c <main>:
+
+
+int main(void)
+{
+	// Set motor direction
+	DDRD |= (1 << PD0) | (1 << PD1);
+  6c:	81 b3       	in	r24, 0x11	; 17
+  6e:	83 60       	ori	r24, 0x03	; 3
+  70:	81 bb       	out	0x11, r24	; 17
+
+	PORTD |= (1 << PD0);
+  72:	82 b3       	in	r24, 0x12	; 18
+  74:	81 60       	ori	r24, 0x01	; 1
+  76:	82 bb       	out	0x12, r24	; 18
+	PORTD &= ~(1 << PD1);
+  78:	82 b3       	in	r24, 0x12	; 18
+  7a:	8d 7f       	andi	r24, 0xFD	; 253
+  7c:	82 bb       	out	0x12, r24	; 18
+
+	// Initialize PWM
+	PWM_Init();
+  7e:	0e 94 45 00 	call	0x8a	; 0x8a <PWM_Init>
+
+	// Set duty cycle to 50%
+	PWM_SetDuty(50);
+  82:	82 e3       	ldi	r24, 0x32	; 50
+  84:	0e 94 4c 00 	call	0x98	; 0x98 <PWM_SetDuty>
+  88:	ff cf       	rjmp	.-2      	; 0x88 <main+0x1c>
+
+0000008a <PWM_Init>:
+
+void PWM_Init()
+{
+	//set PB3 (OC0) as output
+	
+	DDRB |= (1 << PB3);
+  8a:	87 b3       	in	r24, 0x17	; 23
+  8c:	88 60       	ori	r24, 0x08	; 8
+  8e:	87 bb       	out	0x17, r24	; 23
+	
+	// Initial duty cycle = 0
+	OCR0 = 0;
+  90:	1c be       	out	0x3c, r1	; 60
+	
+	// configoure Timer0
+	// fastpwwm
+	// non inverting mode  // perscale = 64
+	
+	TCCR0 = (1 << WGM00) | ( 1 << WGM01)  | (1 << COM01) | ( 1 << CS01) | ( 1 << CS00);
+  92:	8b e6       	ldi	r24, 0x6B	; 107
+  94:	83 bf       	out	0x33, r24	; 51
+  96:	08 95       	ret
+
+00000098 <PWM_SetDuty>:
+}
+
+void PWM_SetDuty(uint8_t duty)
+{
+	// Limit duty cycle to 100
+	if(duty > 100)
+  98:	85 36       	cpi	r24, 0x65	; 101
+  9a:	08 f0       	brcs	.+2      	; 0x9e <PWM_SetDuty+0x6>
+	{
+		duty = 100;
+  9c:	84 e6       	ldi	r24, 0x64	; 100
+	}
+	
+	//convert percentage to 8 bit ocr0 value
+	OCR0 = ((uint16_t)duty * 255) / 100;
+  9e:	9f ef       	ldi	r25, 0xFF	; 255
+  a0:	89 9f       	mul	r24, r25
+  a2:	90 01       	movw	r18, r0
+  a4:	11 24       	eor	r1, r1
+  a6:	36 95       	lsr	r19
+  a8:	27 95       	ror	r18
+  aa:	36 95       	lsr	r19
+  ac:	27 95       	ror	r18
+  ae:	ab e7       	ldi	r26, 0x7B	; 123
+  b0:	b4 e1       	ldi	r27, 0x14	; 20
+  b2:	0e 94 5f 00 	call	0xbe	; 0xbe <__umulhisi3>
+  b6:	96 95       	lsr	r25
+  b8:	87 95       	ror	r24
+  ba:	8c bf       	out	0x3c, r24	; 60
+  bc:	08 95       	ret
+
+000000be <__umulhisi3>:
+  be:	a2 9f       	mul	r26, r18
+  c0:	b0 01       	movw	r22, r0
+  c2:	b3 9f       	mul	r27, r19
+  c4:	c0 01       	movw	r24, r0
+  c6:	a3 9f       	mul	r26, r19
+  c8:	70 0d       	add	r23, r0
+  ca:	81 1d       	adc	r24, r1
+  cc:	11 24       	eor	r1, r1
+  ce:	91 1d       	adc	r25, r1
+  d0:	b2 9f       	mul	r27, r18
+  d2:	70 0d       	add	r23, r0
+  d4:	81 1d       	adc	r24, r1
+  d6:	11 24       	eor	r1, r1
+  d8:	91 1d       	adc	r25, r1
+  da:	08 95       	ret
+
+000000dc <_exit>:
+  dc:	f8 94       	cli
+
+000000de <__stop_program>:
+  de:	ff cf       	rjmp	.-2      	; 0xde <__stop_program>

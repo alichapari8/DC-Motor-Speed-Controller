@@ -1,0 +1,40 @@
+
+# Build output
+Debug/
+Release/
+build/
+dist/
+
+# Compiled files
+*.o
+*.obj
+*.elf
+*.hex
+*.eep
+*.map
+*.lss
+*.a
+*.d
+
+# Debug files
+*.cof
+*.elf
+*.dbg
+*.pdb
+
+# IDE temporary files
+*.user
+*.suo
+*.cache
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup files
+*.bak
+*.old
+*~
