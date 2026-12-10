@@ -6,6 +6,8 @@
 
 void ADC_Init()
 {
+	DDRA &= ~(1 << PA0);
+	PORTA &= ~(1 << PA0);
 	//select Avcc as reference voltage
 	ADMUX = (1 << REFS0);
 	
