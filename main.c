@@ -2,71 +2,87 @@
 #define F_CPU 8000000UL
 
 #include <avr/io.h>
-#include <util/delay.h>
+#include <avr/interrupt.h>
 #include <stdint.h>
 
 #include "adc.h"
 #include "pwm.h"
-#include "interrupt.h"
+#include "encoder.h"
+#include "timer1.h"
+#include "speed_controller.h"
+
+#define MAX_TARGET_RPM 200U
 
 
-int main(void)
+int main (void)
 {
-	uint16_t adc_value;
-	uint8_t duty;
+	
+	   uint16_t adc_value;
+	   uint16_t target_rpm;
+	   uint16_t actual_rpm;
 
-	uint8_t motor_enabled = 1;
+	   uint8_t duty;
+	   
+	   // motor direction
+	   DDRD |= (1 << PD0) | (1 << PD1);
 
-	// Motor direction pins
-	DDRD |= (1 << PD0) | (1 << PD1);
+	   PORTD |= (1 << PD0);
+	   PORTD &= ~(1 << PD1);
+	   
+	   
+	   // initialize modules
+	    ADC_Init();
+	    PWM_Init();
+	    Encoder_Init();
+	    Timer1_Init();
+	    SpeedController_Init();
 
-	PORTD |= (1 << PD0);
-	PORTD &= ~(1 << PD1);
-
-	// Initialize modules
-	ADC_Init();
-	PWM_Init();
-	Interrup_Init();
-
-	while (1)
-	{
-		// Check button event
-		if (Interrupt_GetButtonEvent())
+	    sei();
+		
+		while(1)
 		{
-			// Debounce delay
-			_delay_ms(20);
-
-			// Confirm button is still pressed
-			if (!(PIND & (1 << PD2)))
+			if(Timer1_IsSampleRead())
 			{
-				// Toggle motor state
-				motor_enabled = !motor_enabled;
-
-				// Wait for button release
-				while (!(PIND & (1 << PD2)));
-
-				// Release debounce
-				_delay_ms(20);
+				// read potentiometer
+				adc_value = ADC_Read(0);
+				
+				target_rpm =
+				((uint32_t)adc_value * MAX_TARGET_RPM) / 1023U;
+				
+				// read actual motor speed;
+				 actual_rpm = Encoder_GetRPM(100);
+				 
+				 // stop motor if requested speed is zero
+				 
+				  if (target_rpm == 0)
+				  {
+					  duty = 0;
+					  SpeedController_Init();
+				  }
+				  else if (Encoder_IsMotorStopped())
+				  {
+					  duty = 0;
+				  }
+				  else
+				  {
+					  duty = SpeedController_Update(
+					  target_rpm,
+					  actual_rpm
+					  );
+				  }
+				
+				PWM_SetDuty(duty);
+				
+				
 			}
-
-			// Enable button interrupt again
-			Interrupt_RearmButton();
+			
+			
 		}
-
-		// Read potentiometer
-		adc_value = ADC_Read(0);
-
-		// Convert ADC to percentage
-		duty = ((uint32_t)adc_value * 100U) / 1023U;
-
-		// Control motor
-		if (motor_enabled)
-		{
-			PWM_SetDuty(duty);
-		}
-		else
-		{
-			PWM_SetDuty(0);
-		}
-	}
+		
+		
+		
+		
+	
+	
+	
 }

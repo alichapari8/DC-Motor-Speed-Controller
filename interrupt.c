@@ -1,4 +1,4 @@
-
+/*
 #include <avr/io.h>
 #include <avr/interrupt.h>
 #include <stdint.h>
@@ -59,3 +59,4 @@ void Interrupt_RearmButton()
 	// enable INT0 
 	GICR |= (1 << INT0);
 }
+*/

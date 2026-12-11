@@ -3,57 +3,57 @@ DC Motor Speed Controller.elf:     file format elf32-avr
 
 Sections:
 Idx Name          Size      VMA       LMA       File off  Algn
-  0 .text         00000254  00000000  00000000  00000074  2**1
+  0 .text         00000326  00000000  00000000  00000094  2**1
                   CONTENTS, ALLOC, LOAD, READONLY, CODE
-  1 .data         00000000  00800060  00800060  000002c8  2**0
+  1 .data         00000002  00800060  00000326  000003ba  2**0
                   CONTENTS, ALLOC, LOAD, DATA
-  2 .bss          00000001  00800060  00800060  000002c8  2**0
+  2 .bss          00000005  00800062  00800062  000003bc  2**0
                   ALLOC
-  3 .comment      00000030  00000000  00000000  000002c8  2**0
+  3 .comment      00000030  00000000  00000000  000003bc  2**0
                   CONTENTS, READONLY
-  4 .note.gnu.avr.deviceinfo 0000003c  00000000  00000000  000002f8  2**2
+  4 .note.gnu.avr.deviceinfo 0000003c  00000000  00000000  000003ec  2**2
                   CONTENTS, READONLY
-  5 .debug_aranges 000000a8  00000000  00000000  00000334  2**0
+  5 .debug_aranges 00000120  00000000  00000000  00000428  2**0
                   CONTENTS, READONLY, DEBUGGING
-  6 .debug_info   00000966  00000000  00000000  000003dc  2**0
+  6 .debug_info   00000c93  00000000  00000000  00000548  2**0
                   CONTENTS, READONLY, DEBUGGING
-  7 .debug_abbrev 0000073e  00000000  00000000  00000d42  2**0
+  7 .debug_abbrev 000008eb  00000000  00000000  000011db  2**0
                   CONTENTS, READONLY, DEBUGGING
-  8 .debug_line   000005c2  00000000  00000000  00001480  2**0
+  8 .debug_line   00000817  00000000  00000000  00001ac6  2**0
                   CONTENTS, READONLY, DEBUGGING
-  9 .debug_frame  000000f0  00000000  00000000  00001a44  2**2
+  9 .debug_frame  000001c8  00000000  00000000  000022e0  2**2
                   CONTENTS, READONLY, DEBUGGING
- 10 .debug_str    000003ea  00000000  00000000  00001b34  2**0
+ 10 .debug_str    000004e4  00000000  00000000  000024a8  2**0
                   CONTENTS, READONLY, DEBUGGING
- 11 .debug_loc    00000191  00000000  00000000  00001f1e  2**0
+ 11 .debug_loc    00000208  00000000  00000000  0000298c  2**0
                   CONTENTS, READONLY, DEBUGGING
- 12 .debug_ranges 00000068  00000000  00000000  000020af  2**0
+ 12 .debug_ranges 000000c0  00000000  00000000  00002b94  2**0
                   CONTENTS, READONLY, DEBUGGING
 
 Disassembly of section .text:
 
 00000000 <__vectors>:
    0:	0c 94 2a 00 	jmp	0x54	; 0x54 <__ctors_end>
-   4:	0c 94 6a 00 	jmp	0xd4	; 0xd4 <__vector_1>
-   8:	0c 94 3c 00 	jmp	0x78	; 0x78 <__bad_interrupt>
-   c:	0c 94 3c 00 	jmp	0x78	; 0x78 <__bad_interrupt>
-  10:	0c 94 3c 00 	jmp	0x78	; 0x78 <__bad_interrupt>
-  14:	0c 94 3c 00 	jmp	0x78	; 0x78 <__bad_interrupt>
-  18:	0c 94 3c 00 	jmp	0x78	; 0x78 <__bad_interrupt>
-  1c:	0c 94 3c 00 	jmp	0x78	; 0x78 <__bad_interrupt>
-  20:	0c 94 3c 00 	jmp	0x78	; 0x78 <__bad_interrupt>
-  24:	0c 94 3c 00 	jmp	0x78	; 0x78 <__bad_interrupt>
-  28:	0c 94 3c 00 	jmp	0x78	; 0x78 <__bad_interrupt>
-  2c:	0c 94 3c 00 	jmp	0x78	; 0x78 <__bad_interrupt>
-  30:	0c 94 3c 00 	jmp	0x78	; 0x78 <__bad_interrupt>
-  34:	0c 94 3c 00 	jmp	0x78	; 0x78 <__bad_interrupt>
-  38:	0c 94 3c 00 	jmp	0x78	; 0x78 <__bad_interrupt>
-  3c:	0c 94 3c 00 	jmp	0x78	; 0x78 <__bad_interrupt>
-  40:	0c 94 3c 00 	jmp	0x78	; 0x78 <__bad_interrupt>
-  44:	0c 94 3c 00 	jmp	0x78	; 0x78 <__bad_interrupt>
-  48:	0c 94 3c 00 	jmp	0x78	; 0x78 <__bad_interrupt>
-  4c:	0c 94 3c 00 	jmp	0x78	; 0x78 <__bad_interrupt>
-  50:	0c 94 3c 00 	jmp	0x78	; 0x78 <__bad_interrupt>
+   4:	0c 94 72 00 	jmp	0xe4	; 0xe4 <__vector_1>
+   8:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+   c:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+  10:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+  14:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+  18:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+  1c:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+  20:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+  24:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+  28:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+  2c:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+  30:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+  34:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+  38:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+  3c:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+  40:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+  44:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+  48:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+  4c:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
+  50:	0c 94 47 00 	jmp	0x8e	; 0x8e <__bad_interrupt>
 
 00000054 <__ctors_end>:
   54:	11 24       	eor	r1, r1
@@ -63,463 +63,625 @@ Disassembly of section .text:
   5c:	de bf       	out	0x3e, r29	; 62
   5e:	cd bf       	out	0x3d, r28	; 61
 
-00000060 <__do_clear_bss>:
-  60:	20 e0       	ldi	r18, 0x00	; 0
+00000060 <__do_copy_data>:
+  60:	10 e0       	ldi	r17, 0x00	; 0
   62:	a0 e6       	ldi	r26, 0x60	; 96
   64:	b0 e0       	ldi	r27, 0x00	; 0
-  66:	01 c0       	rjmp	.+2      	; 0x6a <.do_clear_bss_start>
+  66:	e6 e2       	ldi	r30, 0x26	; 38
+  68:	f3 e0       	ldi	r31, 0x03	; 3
+  6a:	02 c0       	rjmp	.+4      	; 0x70 <__do_copy_data+0x10>
+  6c:	05 90       	lpm	r0, Z+
+  6e:	0d 92       	st	X+, r0
+  70:	a2 36       	cpi	r26, 0x62	; 98
+  72:	b1 07       	cpc	r27, r17
+  74:	d9 f7       	brne	.-10     	; 0x6c <__do_copy_data+0xc>
 
-00000068 <.do_clear_bss_loop>:
-  68:	1d 92       	st	X+, r1
+00000076 <__do_clear_bss>:
+  76:	20 e0       	ldi	r18, 0x00	; 0
+  78:	a2 e6       	ldi	r26, 0x62	; 98
+  7a:	b0 e0       	ldi	r27, 0x00	; 0
+  7c:	01 c0       	rjmp	.+2      	; 0x80 <.do_clear_bss_start>
 
-0000006a <.do_clear_bss_start>:
-  6a:	a1 36       	cpi	r26, 0x61	; 97
-  6c:	b2 07       	cpc	r27, r18
-  6e:	e1 f7       	brne	.-8      	; 0x68 <.do_clear_bss_loop>
-  70:	0e 94 8b 00 	call	0x116	; 0x116 <main>
-  74:	0c 94 28 01 	jmp	0x250	; 0x250 <_exit>
+0000007e <.do_clear_bss_loop>:
+  7e:	1d 92       	st	X+, r1
 
-00000078 <__bad_interrupt>:
-  78:	0c 94 00 00 	jmp	0	; 0x0 <__vectors>
+00000080 <.do_clear_bss_start>:
+  80:	a7 36       	cpi	r26, 0x67	; 103
+  82:	b2 07       	cpc	r27, r18
+  84:	e1 f7       	brne	.-8      	; 0x7e <.do_clear_bss_loop>
+  86:	0e 94 c0 00 	call	0x180	; 0x180 <main>
+  8a:	0c 94 91 01 	jmp	0x322	; 0x322 <_exit>
 
-0000007c <ADC_Init>:
+0000008e <__bad_interrupt>:
+  8e:	0c 94 00 00 	jmp	0	; 0x0 <__vectors>
+
+00000092 <ADC_Init>:
 #include "adc.h"
 
 
 void ADC_Init()
 {
 	DDRA &= ~(1 << PA0);
-  7c:	8a b3       	in	r24, 0x1a	; 26
-  7e:	8e 7f       	andi	r24, 0xFE	; 254
-  80:	8a bb       	out	0x1a, r24	; 26
+  92:	8a b3       	in	r24, 0x1a	; 26
+  94:	8e 7f       	andi	r24, 0xFE	; 254
+  96:	8a bb       	out	0x1a, r24	; 26
 	PORTA &= ~(1 << PA0);
-  82:	8b b3       	in	r24, 0x1b	; 27
-  84:	8e 7f       	andi	r24, 0xFE	; 254
-  86:	8b bb       	out	0x1b, r24	; 27
+  98:	8b b3       	in	r24, 0x1b	; 27
+  9a:	8e 7f       	andi	r24, 0xFE	; 254
+  9c:	8b bb       	out	0x1b, r24	; 27
 	//select Avcc as reference voltage
 	ADMUX = (1 << REFS0);
-  88:	80 e4       	ldi	r24, 0x40	; 64
-  8a:	87 b9       	out	0x07, r24	; 7
+  9e:	80 e4       	ldi	r24, 0x40	; 64
+  a0:	87 b9       	out	0x07, r24	; 7
 	
 	//enable adc
 	// perscale  = 64;
 	
 	ADCSRA = (1<<ADEN) | (1 << ADPS2) | (1 << ADPS1);
-  8c:	86 e8       	ldi	r24, 0x86	; 134
-  8e:	86 b9       	out	0x06, r24	; 6
-  90:	08 95       	ret
+  a2:	86 e8       	ldi	r24, 0x86	; 134
+  a4:	86 b9       	out	0x06, r24	; 6
+  a6:	08 95       	ret
 
-00000092 <ADC_Read>:
+000000a8 <ADC_Read>:
 }
 
 uint16_t ADC_Read(uint8_t channel)
 {
 	//select ADC Channel
 	ADMUX = (ADMUX & 0XE0)  | (channel & 0x07);
-  92:	97 b1       	in	r25, 0x07	; 7
-  94:	90 7e       	andi	r25, 0xE0	; 224
-  96:	87 70       	andi	r24, 0x07	; 7
-  98:	89 2b       	or	r24, r25
-  9a:	87 b9       	out	0x07, r24	; 7
+  a8:	97 b1       	in	r25, 0x07	; 7
+  aa:	90 7e       	andi	r25, 0xE0	; 224
+  ac:	87 70       	andi	r24, 0x07	; 7
+  ae:	89 2b       	or	r24, r25
+  b0:	87 b9       	out	0x07, r24	; 7
 	
 	// start conversion
 	ADCSRA |= (1 << ADSC);
-  9c:	86 b1       	in	r24, 0x06	; 6
-  9e:	80 64       	ori	r24, 0x40	; 64
-  a0:	86 b9       	out	0x06, r24	; 6
+  b2:	86 b1       	in	r24, 0x06	; 6
+  b4:	80 64       	ori	r24, 0x40	; 64
+  b6:	86 b9       	out	0x06, r24	; 6
 	
 	// wait until conversion end
 	while(ADCSRA & (1<<ADSC));
-  a2:	36 99       	sbic	0x06, 6	; 6
-  a4:	fe cf       	rjmp	.-4      	; 0xa2 <ADC_Read+0x10>
+  b8:	36 99       	sbic	0x06, 6	; 6
+  ba:	fe cf       	rjmp	.-4      	; 0xb8 <ADC_Read+0x10>
 	
 	//return adc
 	return ADC;
-  a6:	84 b1       	in	r24, 0x04	; 4
-  a8:	95 b1       	in	r25, 0x05	; 5
+  bc:	84 b1       	in	r24, 0x04	; 4
+  be:	95 b1       	in	r25, 0x05	; 5
 	
 	
-  aa:	08 95       	ret
+  c0:	08 95       	ret
 
-000000ac <Interrup_Init>:
-static volatile uint8_t button_event = 0;
+000000c2 <Encoder_Init>:
 
-void Interrup_Init()
+void Encoder_Reset()
 {
-	//PD2 as Input
-	DDRD &= ~(1 << PD2);
-  ac:	81 b3       	in	r24, 0x11	; 17
-  ae:	8b 7f       	andi	r24, 0xFB	; 251
-  b0:	81 bb       	out	0x11, r24	; 17
-	
-	// Enable internal pull -up
-	PORTD |= (1 << PD2);
-  b2:	82 b3       	in	r24, 0x12	; 18
-  b4:	84 60       	ori	r24, 0x04	; 4
-  b6:	82 bb       	out	0x12, r24	; 18
-	
-	//configure INT0 for Falling edge
-	MCUCR &= ~(1 << ISC00);
-  b8:	85 b7       	in	r24, 0x35	; 53
-  ba:	8e 7f       	andi	r24, 0xFE	; 254
-  bc:	85 bf       	out	0x35, r24	; 53
-	MCUCR |= (1 << ISC01);
-  be:	85 b7       	in	r24, 0x35	; 53
-  c0:	82 60       	ori	r24, 0x02	; 2
-  c2:	85 bf       	out	0x35, r24	; 53
-	
-	// Clear pending interrupt flag
-	GIFR |= ( 1 << INTF0);
-  c4:	8a b7       	in	r24, 0x3a	; 58
-  c6:	80 64       	ori	r24, 0x40	; 64
-  c8:	8a bf       	out	0x3a, r24	; 58
-	
-	// enable INT0
-	GICR |= (1 << INT0);
-  ca:	8b b7       	in	r24, 0x3b	; 59
-  cc:	80 64       	ori	r24, 0x40	; 64
-  ce:	8b bf       	out	0x3b, r24	; 59
-	
-	//enable global interrupt
+	cli();
+	encoder_pulses = 0;
 	sei();
-  d0:	78 94       	sei
-  d2:	08 95       	ret
+  c2:	81 b3       	in	r24, 0x11	; 17
+  c4:	87 7f       	andi	r24, 0xF7	; 247
+  c6:	81 bb       	out	0x11, r24	; 17
+  c8:	82 b3       	in	r24, 0x12	; 18
+  ca:	87 7f       	andi	r24, 0xF7	; 247
+  cc:	82 bb       	out	0x12, r24	; 18
+  ce:	85 b7       	in	r24, 0x35	; 53
+  d0:	8c 60       	ori	r24, 0x0C	; 12
+  d2:	85 bf       	out	0x35, r24	; 53
+  d4:	8a b7       	in	r24, 0x3a	; 58
+  d6:	80 64       	ori	r24, 0x40	; 64
+  d8:	8a bf       	out	0x3a, r24	; 58
+  da:	8b b7       	in	r24, 0x3b	; 59
+  dc:	80 68       	ori	r24, 0x80	; 128
+  de:	8b bf       	out	0x3b, r24	; 59
+  e0:	78 94       	sei
+  e2:	08 95       	ret
 
-000000d4 <__vector_1>:
-}
+000000e4 <__vector_1>:
+  e4:	1f 92       	push	r1
+  e6:	0f 92       	push	r0
+  e8:	0f b6       	in	r0, 0x3f	; 63
+  ea:	0f 92       	push	r0
+  ec:	11 24       	eor	r1, r1
+  ee:	8f 93       	push	r24
+  f0:	9f 93       	push	r25
+  f2:	80 91 62 00 	lds	r24, 0x0062	; 0x800062 <__data_end>
+  f6:	90 91 63 00 	lds	r25, 0x0063	; 0x800063 <__data_end+0x1>
+  fa:	01 96       	adiw	r24, 0x01	; 1
+  fc:	90 93 63 00 	sts	0x0063, r25	; 0x800063 <__data_end+0x1>
+ 100:	80 93 62 00 	sts	0x0062, r24	; 0x800062 <__data_end>
+ 104:	9f 91       	pop	r25
+ 106:	8f 91       	pop	r24
+ 108:	0f 90       	pop	r0
+ 10a:	0f be       	out	0x3f, r0	; 63
+ 10c:	0f 90       	pop	r0
+ 10e:	1f 90       	pop	r1
+ 110:	18 95       	reti
 
-
-ISR(INT0_vect)
+00000112 <Encoder_GetPulsesAndReset>:
+uint16_t Encoder_GetPulsesAndReset()
 {
-  d4:	1f 92       	push	r1
-  d6:	0f 92       	push	r0
-  d8:	0f b6       	in	r0, 0x3f	; 63
-  da:	0f 92       	push	r0
-  dc:	11 24       	eor	r1, r1
-  de:	8f 93       	push	r24
-	// Disable INT0 untill button is processed
-	GICR &= ~(1 << INT0);
-  e0:	8b b7       	in	r24, 0x3b	; 59
-  e2:	8f 7b       	andi	r24, 0xBF	; 191
-  e4:	8b bf       	out	0x3b, r24	; 59
+	uint16_t pulese;
+	uint8_t old_sreg;
 	
-	// NOTify main loop
-	button_event = 1;
-  e6:	81 e0       	ldi	r24, 0x01	; 1
-  e8:	80 93 60 00 	sts	0x0060, r24	; 0x800060 <__DATA_REGION_ORIGIN__>
+	old_sreg = SREG;
+ 112:	2f b7       	in	r18, 0x3f	; 63
+	cli();
+ 114:	f8 94       	cli
+	
+	pulese = encoder_pulses;
+ 116:	80 91 62 00 	lds	r24, 0x0062	; 0x800062 <__data_end>
+ 11a:	90 91 63 00 	lds	r25, 0x0063	; 0x800063 <__data_end+0x1>
+	encoder_pulses = 0;
+ 11e:	10 92 63 00 	sts	0x0063, r1	; 0x800063 <__data_end+0x1>
+ 122:	10 92 62 00 	sts	0x0062, r1	; 0x800062 <__data_end>
+	
+	SREG = old_sreg;
+ 126:	2f bf       	out	0x3f, r18	; 63
+	return pulese;
+	
 }
-  ec:	8f 91       	pop	r24
-  ee:	0f 90       	pop	r0
-  f0:	0f be       	out	0x3f, r0	; 63
-  f2:	0f 90       	pop	r0
-  f4:	1f 90       	pop	r1
-  f6:	18 95       	reti
+ 128:	08 95       	ret
 
-000000f8 <Interrupt_GetButtonEvent>:
-
-
-uint8_t Interrupt_GetButtonEvent()
-{
-	if(button_event)
-  f8:	80 91 60 00 	lds	r24, 0x0060	; 0x800060 <__DATA_REGION_ORIGIN__>
-  fc:	88 23       	and	r24, r24
-  fe:	19 f0       	breq	.+6      	; 0x106 <Interrupt_GetButtonEvent+0xe>
-	{
-		button_event =0;
- 100:	10 92 60 00 	sts	0x0060, r1	; 0x800060 <__DATA_REGION_ORIGIN__>
-		return 1;
- 104:	81 e0       	ldi	r24, 0x01	; 1
-	}
+0000012a <Encoder_CalculateRPM>:
+	if(sample_time_ms == 0);
 	return 0;
-}
- 106:	08 95       	ret
-
-00000108 <Interrupt_RearmButton>:
-
-
-void Interrupt_RearmButton()
-{
-	// Clear pending interrupt flag
-	GIFR |= (1<<INTF0);
- 108:	8a b7       	in	r24, 0x3a	; 58
- 10a:	80 64       	ori	r24, 0x40	; 64
- 10c:	8a bf       	out	0x3a, r24	; 58
 	
-	// enable INT0 
-	GICR |= (1 << INT0);
- 10e:	8b b7       	in	r24, 0x3b	; 59
- 110:	80 64       	ori	r24, 0x40	; 64
- 112:	8b bf       	out	0x3b, r24	; 59
- 114:	08 95       	ret
+	rpm = ((uint32_t)pulse_count * 60000UL) /((uint32_t)ENCODER_PPR * sample_time_ms);
+	return rpm;
+}
+ 12a:	80 e0       	ldi	r24, 0x00	; 0
+ 12c:	90 e0       	ldi	r25, 0x00	; 0
+ 12e:	08 95       	ret
 
-00000116 <main>:
-	uint8_t duty;
+00000130 <Encoder_GetRPM>:
 
-	uint8_t motor_enabled = 1;
 
-	// Motor direction pins
-	DDRD |= (1 << PD0) | (1 << PD1);
- 116:	81 b3       	in	r24, 0x11	; 17
- 118:	83 60       	ori	r24, 0x03	; 3
- 11a:	81 bb       	out	0x11, r24	; 17
-
-	PORTD |= (1 << PD0);
- 11c:	82 b3       	in	r24, 0x12	; 18
- 11e:	81 60       	ori	r24, 0x01	; 1
- 120:	82 bb       	out	0x12, r24	; 18
-	PORTD &= ~(1 << PD1);
- 122:	82 b3       	in	r24, 0x12	; 18
- 124:	8d 7f       	andi	r24, 0xFD	; 253
- 126:	82 bb       	out	0x12, r24	; 18
-
-	// Initialize modules
-	ADC_Init();
- 128:	0e 94 3e 00 	call	0x7c	; 0x7c <ADC_Init>
-	PWM_Init();
- 12c:	0e 94 cd 00 	call	0x19a	; 0x19a <PWM_Init>
-	Interrup_Init();
- 130:	0e 94 56 00 	call	0xac	; 0xac <Interrup_Init>
-int main(void)
+uint16_t Encoder_GetRPM(uint16_t sample_time_ms)
 {
-	uint16_t adc_value;
-	uint8_t duty;
+ 130:	cf 93       	push	r28
+ 132:	df 93       	push	r29
+ 134:	ec 01       	movw	r28, r24
+	uint16_t pulse_count;
 
-	uint8_t motor_enabled = 1;
- 134:	c1 e0       	ldi	r28, 0x01	; 1
-	Interrup_Init();
+	pulse_count = Encoder_GetPulsesAndReset();
+ 136:	0e 94 89 00 	call	0x112	; 0x112 <Encoder_GetPulsesAndReset>
 
-	while (1)
+	if (pulse_count == 0)
+ 13a:	00 97       	sbiw	r24, 0x00	; 0
+ 13c:	89 f4       	brne	.+34     	; 0x160 <Encoder_GetRPM+0x30>
 	{
-		// Check button event
-		if (Interrupt_GetButtonEvent())
- 136:	0e 94 7c 00 	call	0xf8	; 0xf8 <Interrupt_GetButtonEvent>
- 13a:	88 23       	and	r24, r24
- 13c:	b1 f0       	breq	.+44     	; 0x16a <main+0x54>
-	#else
-		//round up by default
-		__ticks_dc = (uint32_t)(ceil(fabs(__tmp)));
-	#endif
-
-	__builtin_avr_delay_cycles(__ticks_dc);
- 13e:	8f e3       	ldi	r24, 0x3F	; 63
- 140:	9c e9       	ldi	r25, 0x9C	; 156
- 142:	01 97       	sbiw	r24, 0x01	; 1
- 144:	f1 f7       	brne	.-4      	; 0x142 <main+0x2c>
- 146:	00 c0       	rjmp	.+0      	; 0x148 <main+0x32>
- 148:	00 00       	nop
+		if (no_pulse_samples < STOP_TIMEOUT_SAMPLES)
+ 13e:	80 91 64 00 	lds	r24, 0x0064	; 0x800064 <no_pulse_samples>
+ 142:	83 30       	cpi	r24, 0x03	; 3
+ 144:	18 f4       	brcc	.+6      	; 0x14c <Encoder_GetRPM+0x1c>
 		{
-			// Debounce delay
-			_delay_ms(20);
+			no_pulse_samples++;
+ 146:	8f 5f       	subi	r24, 0xFF	; 255
+ 148:	80 93 64 00 	sts	0x0064, r24	; 0x800064 <no_pulse_samples>
+		}
 
-			// Confirm button is still pressed
-			if (!(PIND & (1 << PD2)))
- 14a:	82 99       	sbic	0x10, 2	; 16
- 14c:	0c c0       	rjmp	.+24     	; 0x166 <main+0x50>
+		if (no_pulse_samples >= STOP_TIMEOUT_SAMPLES)
+ 14c:	80 91 64 00 	lds	r24, 0x0064	; 0x800064 <no_pulse_samples>
+ 150:	83 30       	cpi	r24, 0x03	; 3
+ 152:	70 f0       	brcs	.+28     	; 0x170 <Encoder_GetRPM+0x40>
+		{
+			motor_stopped = 1;
+ 154:	81 e0       	ldi	r24, 0x01	; 1
+ 156:	80 93 60 00 	sts	0x0060, r24	; 0x800060 <__DATA_REGION_ORIGIN__>
+		}
+
+		return 0;
+ 15a:	80 e0       	ldi	r24, 0x00	; 0
+ 15c:	90 e0       	ldi	r25, 0x00	; 0
+ 15e:	0a c0       	rjmp	.+20     	; 0x174 <Encoder_GetRPM+0x44>
+	}
+
+	no_pulse_samples = 0;
+ 160:	10 92 64 00 	sts	0x0064, r1	; 0x800064 <no_pulse_samples>
+	motor_stopped = 0;
+ 164:	10 92 60 00 	sts	0x0060, r1	; 0x800060 <__DATA_REGION_ORIGIN__>
+
+	return Encoder_CalculateRPM(
+ 168:	be 01       	movw	r22, r28
+ 16a:	0e 94 95 00 	call	0x12a	; 0x12a <Encoder_CalculateRPM>
+ 16e:	02 c0       	rjmp	.+4      	; 0x174 <Encoder_GetRPM+0x44>
+		if (no_pulse_samples >= STOP_TIMEOUT_SAMPLES)
+		{
+			motor_stopped = 1;
+		}
+
+		return 0;
+ 170:	80 e0       	ldi	r24, 0x00	; 0
+ 172:	90 e0       	ldi	r25, 0x00	; 0
+
+	return Encoder_CalculateRPM(
+	pulse_count,
+	sample_time_ms
+	);
+}
+ 174:	df 91       	pop	r29
+ 176:	cf 91       	pop	r28
+ 178:	08 95       	ret
+
+0000017a <Encoder_IsMotorStopped>:
+
+
+uint8_t Encoder_IsMotorStopped(void){
+	
+	return motor_stopped;
+ 17a:	80 91 60 00 	lds	r24, 0x0060	; 0x800060 <__DATA_REGION_ORIGIN__>
+ 17e:	08 95       	ret
+
+00000180 <main>:
+	   uint16_t actual_rpm;
+
+	   uint8_t duty;
+	   
+	   // motor direction
+	   DDRD |= (1 << PD0) | (1 << PD1);
+ 180:	81 b3       	in	r24, 0x11	; 17
+ 182:	83 60       	ori	r24, 0x03	; 3
+ 184:	81 bb       	out	0x11, r24	; 17
+
+	   PORTD |= (1 << PD0);
+ 186:	82 b3       	in	r24, 0x12	; 18
+ 188:	81 60       	ori	r24, 0x01	; 1
+ 18a:	82 bb       	out	0x12, r24	; 18
+	   PORTD &= ~(1 << PD1);
+ 18c:	82 b3       	in	r24, 0x12	; 18
+ 18e:	8d 7f       	andi	r24, 0xFD	; 253
+ 190:	82 bb       	out	0x12, r24	; 18
+	   
+	   
+	   // initialize modules
+	    ADC_Init();
+ 192:	0e 94 49 00 	call	0x92	; 0x92 <ADC_Init>
+	    PWM_Init();
+ 196:	0e 94 01 01 	call	0x202	; 0x202 <PWM_Init>
+	    Encoder_Init();
+ 19a:	0e 94 61 00 	call	0xc2	; 0xc2 <Encoder_Init>
+	    Timer1_Init();
+ 19e:	0e 94 4b 01 	call	0x296	; 0x296 <Timer1_Init>
+	    SpeedController_Init();
+ 1a2:	0e 94 2b 01 	call	0x256	; 0x256 <SpeedController_Init>
+
+	    sei();
+ 1a6:	78 94       	sei
+		
+		while(1)
+		{
+			if(Timer1_IsSampleRead())
+ 1a8:	0e 94 58 01 	call	0x2b0	; 0x2b0 <Timer1_IsSampleRead>
+ 1ac:	88 23       	and	r24, r24
+ 1ae:	e1 f3       	breq	.-8      	; 0x1a8 <main+0x28>
 			{
-				// Toggle motor state
-				motor_enabled = !motor_enabled;
- 14e:	81 e0       	ldi	r24, 0x01	; 1
- 150:	c1 11       	cpse	r28, r1
- 152:	80 e0       	ldi	r24, 0x00	; 0
- 154:	c8 2f       	mov	r28, r24
+				// read potentiometer
+				adc_value = ADC_Read(0);
+ 1b0:	80 e0       	ldi	r24, 0x00	; 0
+ 1b2:	0e 94 54 00 	call	0xa8	; 0xa8 <ADC_Read>
+				
+				target_rpm =
+				((uint32_t)adc_value * MAX_TARGET_RPM) / 1023U;
+ 1b6:	9c 01       	movw	r18, r24
+ 1b8:	a8 ec       	ldi	r26, 0xC8	; 200
+ 1ba:	b0 e0       	ldi	r27, 0x00	; 0
+ 1bc:	0e 94 82 01 	call	0x304	; 0x304 <__umulhisi3>
+ 1c0:	2f ef       	ldi	r18, 0xFF	; 255
+ 1c2:	33 e0       	ldi	r19, 0x03	; 3
+ 1c4:	40 e0       	ldi	r20, 0x00	; 0
+ 1c6:	50 e0       	ldi	r21, 0x00	; 0
+ 1c8:	0e 94 60 01 	call	0x2c0	; 0x2c0 <__udivmodsi4>
+ 1cc:	69 01       	movw	r12, r18
+ 1ce:	7a 01       	movw	r14, r20
+			if(Timer1_IsSampleRead())
+			{
+				// read potentiometer
+				adc_value = ADC_Read(0);
+				
+				target_rpm =
+ 1d0:	e9 01       	movw	r28, r18
+				((uint32_t)adc_value * MAX_TARGET_RPM) / 1023U;
+				
+				// read actual motor speed;
+				 actual_rpm = Encoder_GetRPM(100);
+ 1d2:	84 e6       	ldi	r24, 0x64	; 100
+ 1d4:	90 e0       	ldi	r25, 0x00	; 0
+ 1d6:	0e 94 98 00 	call	0x130	; 0x130 <Encoder_GetRPM>
+ 1da:	8c 01       	movw	r16, r24
+				 
+				 // stop motor if requested speed is zero
+				 
+				  if (target_rpm == 0)
+ 1dc:	cd 2b       	or	r28, r29
+ 1de:	21 f4       	brne	.+8      	; 0x1e8 <main+0x68>
+				  {
+					  duty = 0;
+					  SpeedController_Init();
+ 1e0:	0e 94 2b 01 	call	0x256	; 0x256 <SpeedController_Init>
+				 
+				 // stop motor if requested speed is zero
+				 
+				  if (target_rpm == 0)
+				  {
+					  duty = 0;
+ 1e4:	80 e0       	ldi	r24, 0x00	; 0
+ 1e6:	0a c0       	rjmp	.+20     	; 0x1fc <main+0x7c>
+					  SpeedController_Init();
+				  }
+				  else if (Encoder_IsMotorStopped())
+ 1e8:	0e 94 bd 00 	call	0x17a	; 0x17a <Encoder_IsMotorStopped>
+ 1ec:	81 11       	cpse	r24, r1
+ 1ee:	05 c0       	rjmp	.+10     	; 0x1fa <main+0x7a>
+				  {
+					  duty = 0;
+				  }
+				  else
+				  {
+					  duty = SpeedController_Update(
+ 1f0:	b8 01       	movw	r22, r16
+ 1f2:	c6 01       	movw	r24, r12
+ 1f4:	0e 94 2e 01 	call	0x25c	; 0x25c <SpeedController_Update>
+ 1f8:	01 c0       	rjmp	.+2      	; 0x1fc <main+0x7c>
+					  duty = 0;
+					  SpeedController_Init();
+				  }
+				  else if (Encoder_IsMotorStopped())
+				  {
+					  duty = 0;
+ 1fa:	80 e0       	ldi	r24, 0x00	; 0
+					  target_rpm,
+					  actual_rpm
+					  );
+				  }
+				
+				PWM_SetDuty(duty);
+ 1fc:	0e 94 08 01 	call	0x210	; 0x210 <PWM_SetDuty>
+ 200:	d3 cf       	rjmp	.-90     	; 0x1a8 <main+0x28>
 
-				// Wait for button release
-				while (!(PIND & (1 << PD2)));
- 156:	82 9b       	sbis	0x10, 2	; 16
- 158:	fe cf       	rjmp	.-4      	; 0x156 <main+0x40>
- 15a:	8f e3       	ldi	r24, 0x3F	; 63
- 15c:	9c e9       	ldi	r25, 0x9C	; 156
- 15e:	01 97       	sbiw	r24, 0x01	; 1
- 160:	f1 f7       	brne	.-4      	; 0x15e <main+0x48>
- 162:	00 c0       	rjmp	.+0      	; 0x164 <main+0x4e>
- 164:	00 00       	nop
-				// Release debounce
-				_delay_ms(20);
-			}
-
-			// Enable button interrupt again
-			Interrupt_RearmButton();
- 166:	0e 94 84 00 	call	0x108	; 0x108 <Interrupt_RearmButton>
-		}
-
-		// Read potentiometer
-		adc_value = ADC_Read(0);
- 16a:	80 e0       	ldi	r24, 0x00	; 0
- 16c:	0e 94 49 00 	call	0x92	; 0x92 <ADC_Read>
-
-		// Convert ADC to percentage
-		duty = ((uint32_t)adc_value * 100U) / 1023U;
- 170:	9c 01       	movw	r18, r24
- 172:	a4 e6       	ldi	r26, 0x64	; 100
- 174:	b0 e0       	ldi	r27, 0x00	; 0
- 176:	0e 94 19 01 	call	0x232	; 0x232 <__umulhisi3>
- 17a:	2f ef       	ldi	r18, 0xFF	; 255
- 17c:	33 e0       	ldi	r19, 0x03	; 3
- 17e:	40 e0       	ldi	r20, 0x00	; 0
- 180:	50 e0       	ldi	r21, 0x00	; 0
- 182:	0e 94 f7 00 	call	0x1ee	; 0x1ee <__udivmodsi4>
-
-		// Control motor
-		if (motor_enabled)
- 186:	cc 23       	and	r28, r28
- 188:	21 f0       	breq	.+8      	; 0x192 <main+0x7c>
-		{
-			PWM_SetDuty(duty);
- 18a:	82 2f       	mov	r24, r18
- 18c:	0e 94 d4 00 	call	0x1a8	; 0x1a8 <PWM_SetDuty>
- 190:	d2 cf       	rjmp	.-92     	; 0x136 <main+0x20>
-		}
-		else
-		{
-			PWM_SetDuty(0);
- 192:	80 e0       	ldi	r24, 0x00	; 0
- 194:	0e 94 d4 00 	call	0x1a8	; 0x1a8 <PWM_SetDuty>
- 198:	ce cf       	rjmp	.-100    	; 0x136 <main+0x20>
-
-0000019a <PWM_Init>:
+00000202 <PWM_Init>:
 
 void PWM_Init()
 {
 	//set PB3 (OC0) as output
 	
 	DDRB |= (1 << PB3);
- 19a:	87 b3       	in	r24, 0x17	; 23
- 19c:	88 60       	ori	r24, 0x08	; 8
- 19e:	87 bb       	out	0x17, r24	; 23
+ 202:	87 b3       	in	r24, 0x17	; 23
+ 204:	88 60       	ori	r24, 0x08	; 8
+ 206:	87 bb       	out	0x17, r24	; 23
 	
 	// Initial duty cycle = 0
 	OCR0 = 0;
- 1a0:	1c be       	out	0x3c, r1	; 60
+ 208:	1c be       	out	0x3c, r1	; 60
 	
 	// configoure Timer0
 	// fastpwwm
 	// non inverting mode  // perscale = 64
 	
 	TCCR0 = (1 << WGM00) | ( 1 << WGM01)  | (1 << COM01) | ( 1 << CS01) | ( 1 << CS00);
- 1a2:	8b e6       	ldi	r24, 0x6B	; 107
- 1a4:	83 bf       	out	0x33, r24	; 51
- 1a6:	08 95       	ret
+ 20a:	8b e6       	ldi	r24, 0x6B	; 107
+ 20c:	83 bf       	out	0x33, r24	; 51
+ 20e:	08 95       	ret
 
-000001a8 <PWM_SetDuty>:
+00000210 <PWM_SetDuty>:
 }
 
 void PWM_SetDuty(uint8_t duty)
 {
 	// Limit duty cycle to 100
 	if(duty > 100)
- 1a8:	85 36       	cpi	r24, 0x65	; 101
- 1aa:	08 f0       	brcs	.+2      	; 0x1ae <PWM_SetDuty+0x6>
+ 210:	85 36       	cpi	r24, 0x65	; 101
+ 212:	08 f0       	brcs	.+2      	; 0x216 <PWM_SetDuty+0x6>
 	{
 		duty = 100;
- 1ac:	84 e6       	ldi	r24, 0x64	; 100
+ 214:	84 e6       	ldi	r24, 0x64	; 100
 	}
 	
 	// Exact 0% duty
 	if(duty == 0)
- 1ae:	81 11       	cpse	r24, r1
- 1b0:	08 c0       	rjmp	.+16     	; 0x1c2 <PWM_SetDuty+0x1a>
+ 216:	81 11       	cpse	r24, r1
+ 218:	08 c0       	rjmp	.+16     	; 0x22a <PWM_SetDuty+0x1a>
 	{
 		TCCR0 &= ~((1<<COM01) | (1 << COM00));
- 1b2:	83 b7       	in	r24, 0x33	; 51
- 1b4:	8f 7c       	andi	r24, 0xCF	; 207
- 1b6:	83 bf       	out	0x33, r24	; 51
+ 21a:	83 b7       	in	r24, 0x33	; 51
+ 21c:	8f 7c       	andi	r24, 0xCF	; 207
+ 21e:	83 bf       	out	0x33, r24	; 51
 		PORTB &= ~(1 << PB3);
- 1b8:	88 b3       	in	r24, 0x18	; 24
- 1ba:	87 7f       	andi	r24, 0xF7	; 247
- 1bc:	88 bb       	out	0x18, r24	; 24
+ 220:	88 b3       	in	r24, 0x18	; 24
+ 222:	87 7f       	andi	r24, 0xF7	; 247
+ 224:	88 bb       	out	0x18, r24	; 24
 		OCR0 = 0;
- 1be:	1c be       	out	0x3c, r1	; 60
+ 226:	1c be       	out	0x3c, r1	; 60
 		return;
- 1c0:	08 95       	ret
+ 228:	08 95       	ret
 	}
 	
 	// Enable Non-Inverting PWM
 	TCCR0 &= ~((1 << COM01) | (1 << COM00));
- 1c2:	93 b7       	in	r25, 0x33	; 51
- 1c4:	9f 7c       	andi	r25, 0xCF	; 207
- 1c6:	93 bf       	out	0x33, r25	; 51
+ 22a:	93 b7       	in	r25, 0x33	; 51
+ 22c:	9f 7c       	andi	r25, 0xCF	; 207
+ 22e:	93 bf       	out	0x33, r25	; 51
 	TCCR0 |= (1 << COM01);
- 1c8:	93 b7       	in	r25, 0x33	; 51
- 1ca:	90 62       	ori	r25, 0x20	; 32
- 1cc:	93 bf       	out	0x33, r25	; 51
+ 230:	93 b7       	in	r25, 0x33	; 51
+ 232:	90 62       	ori	r25, 0x20	; 32
+ 234:	93 bf       	out	0x33, r25	; 51
 	
 	//convert percentage to 8 bit ocr0 value
 	OCR0 = ((uint16_t)duty * 255) / 100;
- 1ce:	9f ef       	ldi	r25, 0xFF	; 255
- 1d0:	89 9f       	mul	r24, r25
- 1d2:	90 01       	movw	r18, r0
- 1d4:	11 24       	eor	r1, r1
- 1d6:	36 95       	lsr	r19
- 1d8:	27 95       	ror	r18
- 1da:	36 95       	lsr	r19
- 1dc:	27 95       	ror	r18
- 1de:	ab e7       	ldi	r26, 0x7B	; 123
- 1e0:	b4 e1       	ldi	r27, 0x14	; 20
- 1e2:	0e 94 19 01 	call	0x232	; 0x232 <__umulhisi3>
- 1e6:	96 95       	lsr	r25
- 1e8:	87 95       	ror	r24
- 1ea:	8c bf       	out	0x3c, r24	; 60
- 1ec:	08 95       	ret
+ 236:	9f ef       	ldi	r25, 0xFF	; 255
+ 238:	89 9f       	mul	r24, r25
+ 23a:	90 01       	movw	r18, r0
+ 23c:	11 24       	eor	r1, r1
+ 23e:	36 95       	lsr	r19
+ 240:	27 95       	ror	r18
+ 242:	36 95       	lsr	r19
+ 244:	27 95       	ror	r18
+ 246:	ab e7       	ldi	r26, 0x7B	; 123
+ 248:	b4 e1       	ldi	r27, 0x14	; 20
+ 24a:	0e 94 82 01 	call	0x304	; 0x304 <__umulhisi3>
+ 24e:	96 95       	lsr	r25
+ 250:	87 95       	ror	r24
+ 252:	8c bf       	out	0x3c, r24	; 60
+ 254:	08 95       	ret
 
-000001ee <__udivmodsi4>:
- 1ee:	a1 e2       	ldi	r26, 0x21	; 33
- 1f0:	1a 2e       	mov	r1, r26
- 1f2:	aa 1b       	sub	r26, r26
- 1f4:	bb 1b       	sub	r27, r27
- 1f6:	fd 01       	movw	r30, r26
- 1f8:	0d c0       	rjmp	.+26     	; 0x214 <__udivmodsi4_ep>
+00000256 <SpeedController_Init>:
+static uint8_t current_duty = 0;
 
-000001fa <__udivmodsi4_loop>:
- 1fa:	aa 1f       	adc	r26, r26
- 1fc:	bb 1f       	adc	r27, r27
- 1fe:	ee 1f       	adc	r30, r30
- 200:	ff 1f       	adc	r31, r31
- 202:	a2 17       	cp	r26, r18
- 204:	b3 07       	cpc	r27, r19
- 206:	e4 07       	cpc	r30, r20
- 208:	f5 07       	cpc	r31, r21
- 20a:	20 f0       	brcs	.+8      	; 0x214 <__udivmodsi4_ep>
- 20c:	a2 1b       	sub	r26, r18
- 20e:	b3 0b       	sbc	r27, r19
- 210:	e4 0b       	sbc	r30, r20
- 212:	f5 0b       	sbc	r31, r21
+void SpeedController_Init(void)
+{
+	error = 0;
+	current_duty = 0;
+ 256:	10 92 65 00 	sts	0x0065, r1	; 0x800065 <current_duty>
+ 25a:	08 95       	ret
 
-00000214 <__udivmodsi4_ep>:
- 214:	66 1f       	adc	r22, r22
- 216:	77 1f       	adc	r23, r23
- 218:	88 1f       	adc	r24, r24
- 21a:	99 1f       	adc	r25, r25
- 21c:	1a 94       	dec	r1
- 21e:	69 f7       	brne	.-38     	; 0x1fa <__udivmodsi4_loop>
- 220:	60 95       	com	r22
- 222:	70 95       	com	r23
- 224:	80 95       	com	r24
- 226:	90 95       	com	r25
- 228:	9b 01       	movw	r18, r22
- 22a:	ac 01       	movw	r20, r24
- 22c:	bd 01       	movw	r22, r26
- 22e:	cf 01       	movw	r24, r30
- 230:	08 95       	ret
+0000025c <SpeedController_Update>:
+uint16_t actual_rpm
+)
+{
+	int32_t output;
 
-00000232 <__umulhisi3>:
- 232:	a2 9f       	mul	r26, r18
- 234:	b0 01       	movw	r22, r0
- 236:	b3 9f       	mul	r27, r19
- 238:	c0 01       	movw	r24, r0
- 23a:	a3 9f       	mul	r26, r19
- 23c:	70 0d       	add	r23, r0
- 23e:	81 1d       	adc	r24, r1
- 240:	11 24       	eor	r1, r1
- 242:	91 1d       	adc	r25, r1
- 244:	b2 9f       	mul	r27, r18
- 246:	70 0d       	add	r23, r0
- 248:	81 1d       	adc	r24, r1
- 24a:	11 24       	eor	r1, r1
- 24c:	91 1d       	adc	r25, r1
- 24e:	08 95       	ret
+	error = (int16_t)target_rpm -
+ 25c:	86 1b       	sub	r24, r22
+ 25e:	97 0b       	sbc	r25, r23
+	(int16_t)actual_rpm;
 
-00000250 <_exit>:
- 250:	f8 94       	cli
+	output = current_duty + (KP * error);
+ 260:	88 0f       	add	r24, r24
+ 262:	99 1f       	adc	r25, r25
+ 264:	20 91 65 00 	lds	r18, 0x0065	; 0x800065 <current_duty>
+ 268:	82 0f       	add	r24, r18
+ 26a:	91 1d       	adc	r25, r1
+ 26c:	09 2e       	mov	r0, r25
+ 26e:	00 0c       	add	r0, r0
+ 270:	aa 0b       	sbc	r26, r26
+ 272:	bb 0b       	sbc	r27, r27
 
-00000252 <__stop_program>:
- 252:	ff cf       	rjmp	.-2      	; 0x252 <__stop_program>
+	if (output > MAX_DUTY)
+ 274:	85 36       	cpi	r24, 0x65	; 101
+ 276:	91 05       	cpc	r25, r1
+ 278:	a1 05       	cpc	r26, r1
+ 27a:	b1 05       	cpc	r27, r1
+ 27c:	24 f0       	brlt	.+8      	; 0x286 <SpeedController_Update+0x2a>
+	output = MAX_DUTY;
+ 27e:	84 e6       	ldi	r24, 0x64	; 100
+ 280:	90 e0       	ldi	r25, 0x00	; 0
+ 282:	a0 e0       	ldi	r26, 0x00	; 0
+ 284:	b0 e0       	ldi	r27, 0x00	; 0
+
+	if (output < 0)
+ 286:	bb 23       	and	r27, r27
+ 288:	1c f4       	brge	.+6      	; 0x290 <SpeedController_Update+0x34>
+	output = 0;
+ 28a:	80 e0       	ldi	r24, 0x00	; 0
+ 28c:	90 e0       	ldi	r25, 0x00	; 0
+ 28e:	dc 01       	movw	r26, r24
+
+	current_duty = (int16_t)output;
+ 290:	80 93 65 00 	sts	0x0065, r24	; 0x800065 <current_duty>
+
+	return (uint8_t)current_duty;
+ 294:	08 95       	ret
+
+00000296 <Timer1_Init>:
+}
+
+ISR(TIMER1_COMP_vect)
+{
+	sample_ready = 1;
+}
+ 296:	1f bc       	out	0x2f, r1	; 47
+ 298:	8b e0       	ldi	r24, 0x0B	; 11
+ 29a:	8e bd       	out	0x2e, r24	; 46
+ 29c:	83 ed       	ldi	r24, 0xD3	; 211
+ 29e:	90 e3       	ldi	r25, 0x30	; 48
+ 2a0:	9b bd       	out	0x2b, r25	; 43
+ 2a2:	8a bd       	out	0x2a, r24	; 42
+ 2a4:	1d bc       	out	0x2d, r1	; 45
+ 2a6:	1c bc       	out	0x2c, r1	; 44
+ 2a8:	89 b7       	in	r24, 0x39	; 57
+ 2aa:	80 61       	ori	r24, 0x10	; 16
+ 2ac:	89 bf       	out	0x39, r24	; 57
+ 2ae:	08 95       	ret
+
+000002b0 <Timer1_IsSampleRead>:
+
+uint8_t Timer1_IsSampleRead()
+{
+	if(sample_ready)
+ 2b0:	80 91 66 00 	lds	r24, 0x0066	; 0x800066 <sample_ready>
+ 2b4:	88 23       	and	r24, r24
+ 2b6:	19 f0       	breq	.+6      	; 0x2be <Timer1_IsSampleRead+0xe>
+	{
+		sample_ready = 0;
+ 2b8:	10 92 66 00 	sts	0x0066, r1	; 0x800066 <sample_ready>
+		return 1;
+ 2bc:	81 e0       	ldi	r24, 0x01	; 1
+	}
+	return 0;
+}
+ 2be:	08 95       	ret
+
+000002c0 <__udivmodsi4>:
+ 2c0:	a1 e2       	ldi	r26, 0x21	; 33
+ 2c2:	1a 2e       	mov	r1, r26
+ 2c4:	aa 1b       	sub	r26, r26
+ 2c6:	bb 1b       	sub	r27, r27
+ 2c8:	fd 01       	movw	r30, r26
+ 2ca:	0d c0       	rjmp	.+26     	; 0x2e6 <__udivmodsi4_ep>
+
+000002cc <__udivmodsi4_loop>:
+ 2cc:	aa 1f       	adc	r26, r26
+ 2ce:	bb 1f       	adc	r27, r27
+ 2d0:	ee 1f       	adc	r30, r30
+ 2d2:	ff 1f       	adc	r31, r31
+ 2d4:	a2 17       	cp	r26, r18
+ 2d6:	b3 07       	cpc	r27, r19
+ 2d8:	e4 07       	cpc	r30, r20
+ 2da:	f5 07       	cpc	r31, r21
+ 2dc:	20 f0       	brcs	.+8      	; 0x2e6 <__udivmodsi4_ep>
+ 2de:	a2 1b       	sub	r26, r18
+ 2e0:	b3 0b       	sbc	r27, r19
+ 2e2:	e4 0b       	sbc	r30, r20
+ 2e4:	f5 0b       	sbc	r31, r21
+
+000002e6 <__udivmodsi4_ep>:
+ 2e6:	66 1f       	adc	r22, r22
+ 2e8:	77 1f       	adc	r23, r23
+ 2ea:	88 1f       	adc	r24, r24
+ 2ec:	99 1f       	adc	r25, r25
+ 2ee:	1a 94       	dec	r1
+ 2f0:	69 f7       	brne	.-38     	; 0x2cc <__udivmodsi4_loop>
+ 2f2:	60 95       	com	r22
+ 2f4:	70 95       	com	r23
+ 2f6:	80 95       	com	r24
+ 2f8:	90 95       	com	r25
+ 2fa:	9b 01       	movw	r18, r22
+ 2fc:	ac 01       	movw	r20, r24
+ 2fe:	bd 01       	movw	r22, r26
+ 300:	cf 01       	movw	r24, r30
+ 302:	08 95       	ret
+
+00000304 <__umulhisi3>:
+ 304:	a2 9f       	mul	r26, r18
+ 306:	b0 01       	movw	r22, r0
+ 308:	b3 9f       	mul	r27, r19
+ 30a:	c0 01       	movw	r24, r0
+ 30c:	a3 9f       	mul	r26, r19
+ 30e:	70 0d       	add	r23, r0
+ 310:	81 1d       	adc	r24, r1
+ 312:	11 24       	eor	r1, r1
+ 314:	91 1d       	adc	r25, r1
+ 316:	b2 9f       	mul	r27, r18
+ 318:	70 0d       	add	r23, r0
+ 31a:	81 1d       	adc	r24, r1
+ 31c:	11 24       	eor	r1, r1
+ 31e:	91 1d       	adc	r25, r1
+ 320:	08 95       	ret
+
+00000322 <_exit>:
+ 322:	f8 94       	cli
+
+00000324 <__stop_program>:
+ 324:	ff cf       	rjmp	.-2      	; 0x324 <__stop_program>
